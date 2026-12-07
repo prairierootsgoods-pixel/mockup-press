@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mockup Press User Guide | Prairie Roots Goods</title>
+<meta name="description" content="How to use Mockup Press, the free mockup generator for print-on-demand sellers: product photos, print areas, light and dark designs, and Etsy-ready downloads.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<!-- ANALYTICS: paste your Google Analytics (GA4) snippet right below this line. -->
+<style>
+:root{
+  --bg:#E8ECE4; --surface:#F7F8F3; --side:#EEF1EA; --ink:#1E2721; --muted:#566258; --line:#C5CDC0;
+  --accent:#C38B22; --accent-ink:#241A04; --sage:#4F6E5C;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131815; --surface:#1C231F; --side:#171D19; --ink:#E5E9E1; --muted:#9BA89E; --line:#33403A;
+    --accent:#E0AA43; --accent-ink:#1C1402; --sage:#8BAE98;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131815; --surface:#1C231F; --side:#171D19; --ink:#E5E9E1; --muted:#9BA89E; --line:#33403A;
+  --accent:#E0AA43; --accent-ink:#1C1402; --sage:#8BAE98;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6}
+a{color:var(--sage)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--side);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:12px 24px;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--side);z-index:11}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand svg{width:28px;height:28px;color:var(--accent);flex:none}
+.brand b{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.brand span{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.top .open{margin-left:auto;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:9px 16px;border-radius:8px;font-size:14px}
+.top .open:hover{filter:brightness(1.06)}
+
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+.toc{position:sticky;top:96px;align-self:start;font-size:14px}
+.toc p{margin:0 0 8px;font-weight:700;color:var(--muted);font-size:13px}
+.toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.toc a{display:block;padding:5px 0 5px 14px;margin-left:-2px;border-left:2px solid transparent;color:var(--ink);text-decoration:none}
+.toc a:hover,.toc a.on{border-left-color:var(--accent);color:var(--accent)}
+
+main{max-width:72ch}
+h1{font-size:clamp(30px,4vw,42px);font-weight:800;letter-spacing:-.025em;line-height:1.1;margin:0 0 12px}
+.intro{font-size:18px;color:var(--muted);margin:0 0 8px}
+h2{font-size:26px;font-weight:800;letter-spacing:-.015em;line-height:1.2;margin:56px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font-size:19px;font-weight:700;margin:28px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 6px}
+b,strong{font-weight:700}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:var(--surface);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+.ui{font-weight:700;color:var(--ink)}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:14px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;border:2px solid var(--accent);color:var(--accent);font-weight:800;display:grid;place-items:center;font-size:14px}
+.note{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;margin:18px 0}
+.note p:last-child{margin:0}
+.tablewrap{overflow-x:auto;margin:0 0 18px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--surface)}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:var(--side)}
+tr:last-child td{border-bottom:0}
+.qa h3{margin-top:22px}
+.end{margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.end p{margin:0}
+.end a{background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:8px}
+
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr;gap:0;padding-top:28px}
+  .toc{position:static;margin-bottom:28px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+  .toc ol{columns:2;column-gap:16px;border-left:0}
+  .toc a{padding-left:0;border-left:0}
+}
+@media (max-width:480px){ .top{padding:10px 16px} .layout{padding-left:16px;padding-right:16px} .toc ol{columns:1} }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://prairierootsgoods.com/studio/mockup-press/">
+    <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="17" cy="17" r="9"/><path d="M17 1v32M1 17h32"/></svg>
+    <div><b>Mockup Press</b><span>User guide</span></div>
+  </a>
+  <a class="open" href="./">Open Mockup Press</a>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Guide contents">
+    <p>In this guide</p>
+    <ol>
+      <li><a href="#welcome">Welcome</a></li>
+      <li><a href="#quick-start">Quick start</a></li>
+      <li><a href="#photos">Step 1: Product photos</a></li>
+      <li><a href="#designs">Step 2: Designs and layers</a></li>
+      <li><a href="#print-area">Step 3: Print area</a></li>
+      <li><a href="#download">Step 4: Review and download</a></li>
+      <li><a href="#saving">Saving your work</a></li>
+      <li><a href="#tips">Tips and troubleshooting</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <h1>Mockup Press user guide</h1>
+    <p class="intro">Everything you need to go from blank product photos and a design file to a finished set of listing images.</p>
+
+    <h2 id="welcome">Welcome</h2>
+    <p>Mockup Press puts your designs on your own product photos, in every color you sell, with the exact same placement every time. It’s free, needs no account, and works in your web browser.</p>
+    <p>It was built for print-on-demand sellers who need a full set of listing photos for every design: one image per shirt color, front, back and sleeve, sized for Etsy, without Photoshop.</p>
+    <p><strong>What you need to start:</strong></p>
+    <ul>
+      <li><strong>Product photos:</strong> blank products photographed without a design, such as a plain tee in each color you sell. Use your own, or load a ready-made <a href="https://prairierootsgoods.com/product-category/mockup-packs/">Mockup Pack</a>.</li>
+      <li><strong>Your design:</strong> a PNG file with a transparent background. If you print light ink on dark shirts and dark ink on light shirts, have both versions ready.</li>
+      <li><strong>A computer:</strong> Mockup Press works on phones too, but adjusting print areas is much easier with a mouse.</li>
+    </ul>
+    <div class="note"><p><strong>Your files stay private.</strong> Everything happens inside your browser. Your photos and designs are never uploaded to any server.</p></div>
+
+    <h2 id="quick-start">Quick start: your first mockups in two minutes</h2>
+    <p>The tool runs top to bottom in four numbered steps on the left. The big preview on the right shows your work as you go, and the Review area below it shows exactly what you’ll download.</p>
+    <ol class="steps">
+      <li><strong>Add your product photos.</strong> In step 1, click <span class="ui">Add photos or a pack</span> and choose your blank product photos, or drop a Mockup Pack zip. Fronts load first, and the tool finds each product and places its print area for you.</li>
+      <li><strong>Add your design.</strong> In step 2, click <span class="ui">Add designs</span> and choose your PNG. It lands on every front photo right away. Add the light-ink and dark-ink versions together and each goes on the right shirt colors. Tick <span class="ui">Back</span> or <span class="ui">Side</span> on the design card to print there too.</li>
+      <li><strong>Check the results.</strong> Scroll to <span class="ui">Review</span>. Click the magnifier on any card to see it at full size.</li>
+      <li><strong>Fine-tune if you need to.</strong> Drag the print box on the preview, then click <span class="ui">Apply placement to all front photos</span> on the design card so every color matches.</li>
+      <li><strong>Download.</strong> Click <span class="ui">Download this design</span>. You get one zip with a finished mockup for every photo, ready to upload to Etsy.</li>
+    </ol>
+    <p>That’s the whole loop. The rest of this guide covers each step in detail.</p>
+
+    <h2 id="photos">Step 1: Product photos</h2>
+    <p>Product photos are the blanks your designs go on. Add as many as you like: every color of a tee, a hoodie, a hat, a water bottle.</p>
+    <h3>Three ways to add photos</h3>
+    <ul>
+      <li><strong>Individual photos:</strong> click <span class="ui">Add photos or a pack</span> and select several at once (hold <strong>Ctrl</strong> or <strong>Shift</strong>), or drag a group of files onto that box. PNG and JPG both work.</li>
+      <li><strong>A zip of photos:</strong> drop a zip file and every image inside is added.</li>
+      <li><strong>A Mockup Pack:</strong> drop a pack zip and the photos arrive with their print areas already set up.</li>
+    </ul>
+    <div class="note"><p><strong>Just exploring?</strong> Click any thumbnail under <span class="ui">Try a sample</span> to add one of our sample photos, from tees to a mug and a candle, or <span class="ui">Add all</span> for the whole set. On a first visit, <span class="ui">Try it with sample photos</span> in the empty preview loads them in one click.</p></div>
+    <h3>What happens when photos load</h3>
+    <ul>
+      <li><strong>Fronts come first.</strong> Each new batch is ordered fronts, then backs, then sides, and the first front photo is selected, so you start where your design will land.</li>
+      <li><strong>The print area places itself.</strong> The tool finds the product in each photo, flat lays and model photos alike, and puts the print box on the chest. On mugs, candles and other hard products it centers the box on the product’s face. Packs keep their own saved print areas.</li>
+      <li><strong>Each photo is labeled</strong> with its view (Front, Back or Side) and whether it’s a dark or light product, so you can see at a glance which ink it will get.</li>
+    </ul>
+    <h3>Tips for good product photos</h3>
+    <ul>
+      <li>Use front-facing or flat-lay shots. Strongly angled or twisted bodies don’t take a flat print convincingly.</li>
+      <li>Let the product fill most of the frame, so the print area is big enough to work with.</li>
+      <li>Use at least 2000 pixels on the short side, so your downloads stay sharp when Etsy shoppers zoom in.</li>
+      <li>Keep the framing identical across colors if you want a perfectly matched color carousel.</li>
+    </ul>
+    <h3>Managing the list</h3>
+    <ul>
+      <li>Click a photo to see it in the preview.</li>
+      <li>The <strong>up and down arrows</strong> set the order. The order matters: in your download, the first photo becomes image 01, which Etsy uses as your main listing photo.</li>
+      <li>The <strong>×</strong> removes a photo.</li>
+    </ul>
+    <div class="note"><p><strong>Naming tip:</strong> put the view and a 6-digit color code in your filenames, such as <code>01_Gildan_5000_Black_141313_Concrete_Front.jpg</code>. The tool reads <code>Front</code>, <code>Back</code> or <code>Side</code> to set the view, and the color code to set Dark or Light.</p></div>
+
+    <h2 id="designs">Step 2: Designs and layers</h2>
+    <p>Designs are your artwork. Layers are extras that go on top of every mockup, like a logo or a watermark.</p>
+    <h3>Adding designs</h3>
+    <p>Click <span class="ui">Add designs</span> or drop your PNGs. A new design is printed on the <strong>Front</strong> and appears on every front photo right away. Want to see it work first? Add one from <span class="ui">Sample designs</span>, when shown.</p>
+    <p>Each print holds two files:</p>
+    <ul>
+      <li><strong>Light ink</strong>, used on dark products.</li>
+      <li><strong>Dark ink</strong>, used on light products.</li>
+    </ul>
+    <p>The tool sorts each file into the right slot by its ink color, and files with matching names pair up automatically: <code>Trike_light-ink.png</code> and <code>Trike_dark-ink.png</code> become one design called Trike. If a print has only one file, it’s used on every product. Click any slot to add or replace a file, and use <span class="ui">Swap inks</span> if a file landed in the wrong slot.</p>
+    <h3>Front, Back and Side</h3>
+    <p>Under each design’s name are three checkboxes: <strong>Front</strong>, <strong>Back</strong> and <strong>Side</strong>. The small number next to each is how many of your photos have that view.</p>
+    <ul>
+      <li><strong>Tick a box</strong> to print the design there too. The new print starts with the same artwork and gets its own ink slots, so you can swap in different back or sleeve art.</li>
+      <li><strong>Untick a box</strong> to remove that print. A design always keeps at least one.</li>
+      <li>Left-chest prints and labels go on the Front or Back: just move and size the print box in step 3. Side covers either sleeve.</li>
+    </ul>
+    <div class="note"><p><strong>Looking at a photo your design isn’t printed on?</strong> A note above the preview says so, for example “Trike isn’t printed on back photos,” with a button to add it there in one click.</p></div>
+    <h3>Flipping a design</h3>
+    <p>Mirror a design left to right with <strong>⇋</strong>, or turn it upside down with <strong>⇅</strong>. The buttons are in two places:</p>
+    <ul>
+      <li><strong>On the design card,</strong> next to <span class="ui">Remove background</span> in each print’s row.</li>
+      <li><strong>Under the print box on the preview,</strong> at its bottom-right corner. These flip whichever print shows on the photo you’re viewing.</li>
+    </ul>
+    <p>A button turns gold while its flip is on; click it again to undo. Each print flips on its own, so a front print and a back print can face different ways, and the light-ink and dark-ink versions always flip together.</p>
+    <p><strong>Which design is showing.</strong> The card marked <strong>Showing</strong> is the one in the preview and the Review area. Click a card, or move it to the top of the list, to show it.</p>
+    <h3>Print checker</h3>
+    <p>Set <strong>Print width</strong> to the width, in inches, that the design will actually print on the shirt. The badge next to it tells you whether your file is sharp enough:</p>
+    <ul>
+      <li><strong>Green:</strong> 150 DPI or more. Print-ready by Printful’s guidance.</li>
+      <li><strong>Amber or red:</strong> below 150 DPI. The design may print soft or blurry. Hover the badge to see how many pixels wide your file should be.</li>
+      <li><strong>Fades:</strong> the art has large semi-transparent areas, such as soft shadows or glows, which can print unevenly with direct-to-garment printing.</li>
+    </ul>
+    <p><strong>Trim empty space</strong> (on by default) cuts away transparent margins around your art. That way a light and dark version of the same design always come out the same size, however the files were saved.</p>
+    <p><strong>Remove background.</strong> If your design was saved on a solid white or black background, click <span class="ui">Remove background</span> on its card. It works on solid-color backgrounds, including inside letters, but can’t cut a subject out of a busy photo.</p>
+    <h3>Layers on top</h3>
+    <p>Use layers for anything that should appear on your mockups: props like a hat, a journal or a water bottle to style the scene, your shop logo, a watermark, a sale badge. Layers work best as transparent PNGs. To try it, click a prop under <span class="ui">Sample props</span>.</p>
+    <ul>
+      <li>The <strong>eye icon</strong> shows or hides a layer everywhere.</li>
+      <li>A layer placed <strong>Anywhere on the photo</strong> starts <strong>Locked in place</strong> in the bottom-right corner. Uncheck the lock to drag it anywhere on the preview, and resize it from the corners. It lands in the same spot on every photo.</li>
+      <li>A layer can also be set to Front, Back or Side to print a small logo onto every shirt.</li>
+    </ul>
+    <h3>Rotating and flipping layers</h3>
+    <ul>
+      <li><strong>Rotate on the preview:</strong> drag the round handle above an unlocked layer’s box. It clicks into place at 0°, 90° and 180°; hold <strong>Shift</strong> to step by 15°, or <strong>Alt</strong> to turn it freely.</li>
+      <li><strong>Rotate exactly:</strong> use the <strong>Rotate</strong> slider on the layer card, from −180° to 180°.</li>
+      <li><strong>Flip:</strong> click <strong>⇋</strong> to mirror a prop left to right or <strong>⇅</strong> to turn it upside down, either under the layer’s box on the preview or on its card. Mirroring is handy for pointing a prop toward the design.</li>
+    </ul>
+    <div class="note"><p><strong>Props on some photos but not others?</strong> Props that look great on a flat lay can look odd on a model. You can switch layers off for individual photos; see <a href="#download">Review and download</a>.</p></div>
+
+    <h2 id="print-area">Step 3: Print area</h2>
+    <p>The print area is the dashed box on the preview: where the design lands on that photo. Each photo has one print area, for its view, and remembers it. The tool places it for you, so this step is for fine-tuning.</p>
+    <h3>Adjusting the look</h3>
+    <ul>
+      <li><strong>Rotation</strong> tilts the print slightly for angled shots.</li>
+      <li><strong>Product brightness</strong> lightens or darkens the whole photo.</li>
+      <li><strong>Design brightness</strong> lightens or darkens just the print. Lower it slightly on dark shirts if the ink looks too bright to be real.</li>
+    </ul>
+    <h3>Placing the box</h3>
+    <ul>
+      <li><strong>Drag</strong> the box to move it. <strong>Pull a corner</strong> to resize it.</li>
+      <li>On fabric, your design <strong>hangs from the top edge</strong> of the box, like a real print hangs below the collar. On hard surfaces it sits centered in the box.</li>
+      <li>The box <strong>snaps</strong> to the center line, and to the size and position you used on your other photos. Hold <strong>Alt</strong> while dragging to place it freely.</li>
+      <li><strong>Arrow keys</strong> nudge the box. Plus and minus resize it.</li>
+    </ul>
+    <p><strong>Exact numbers.</strong> The four boxes (Center, Top edge, Width, Height) show the placement in percent of the photo. Type values to set them precisely. A <strong>green outline</strong> means that number matches another photo with the same view.</p>
+    <p><strong>Matching every color in one click.</strong> Set up one photo, then click <span class="ui">Apply placement to all front photos</span> (or back, or side) on the design card in step 2. Every photo with the same view gets the identical position and size. <span class="ui">Center</span>, right beside it, centers the print left to right on the photo you’re viewing; center first, then apply, to center every photo at once.</p>
+    <p><strong>The two boxes on the preview.</strong> The dashed box is the print area: the space the print may fill. The thin solid outline inside it shows exactly where your artwork sits. With <strong>Trim empty space</strong> on, the outline hugs the artwork itself instead of the file’s transparent margins.</p>
+    <h3>Advanced</h3>
+    <p>Click <span class="ui">Advanced</span> to open the less-used settings:</p>
+    <ul>
+      <li><strong>Photo name:</strong> used in your download filenames.</li>
+      <li><strong>View:</strong> Front, Back or Side. Change it if a photo was labeled wrong. Use Front for bottles, mugs, hats and other products.</li>
+      <li><strong>Product color:</strong> Dark or Light, which decides the ink.</li>
+      <li><strong>Material:</strong> Fabric for tees, hoodies and totes, where the print follows folds and fabric texture. Hard surface for candles, mugs and bottles, where the print stays flat and centered. Filenames with words like <em>mug</em>, <em>candle</em> or <em>bottle</em> set it automatically.</li>
+      <li><strong>Brand and color name:</strong> stored with photos you save as a pack.</li>
+      <li><strong>Show layers on this photo:</strong> untick it to leave props, logos and watermarks off this photo. The same switch is on its Review card.</li>
+      <li><strong>Hide boxes</strong> shows the preview without guides. <strong>Find the product again</strong> re-runs the automatic placement, and <strong>Reset print area</strong> puts the box back to its standard spot.</li>
+    </ul>
+
+    <h2 id="download">Step 4: Review and download</h2>
+    <p>The <strong>Review</strong> area under the preview shows exactly what your download will contain for the design that is showing. Check it before you download.</p>
+    <h3>On each review card</h3>
+    <ul>
+      <li><strong>Magnifier:</strong> opens the image at full download size. Click the image to zoom to actual pixels where you clicked, and use the arrow keys to move between photos. This is where you catch soft art or a print sitting slightly off.</li>
+      <li><strong>Layers icon</strong> (a small stack, shown once you have a visible layer): hides your props, logos and watermarks on that one photo, and in its download. The design stays. The icon turns red with a slash while layers are hidden; click again to bring them back. Use it to keep props on your flat lays and off your model photos in the same batch.</li>
+      <li><strong>Download arrow:</strong> saves just that one image.</li>
+      <li><strong>×:</strong> leaves that image out of the download. A <span class="ui">Bring back</span> link in step 4 restores anything you removed.</li>
+      <li><strong>Click the card itself</strong> to jump to that photo for editing.</li>
+    </ul>
+    <h3>Download settings</h3>
+    <ul>
+      <li><strong>Image size</strong> sets the short side of each image. 2250 px gives you 3000 × 2250 in the 4:3 shape.</li>
+      <li><strong>Format:</strong> JPG for smaller files, PNG for maximum quality.</li>
+      <li><strong>Image shapes:</strong> Original, Square 1:1, Landscape 4:3, or Portrait 4:5. Etsy recommends 4:3 or square. Cropping is automatic and keeps your prints in frame. Choose several shapes and each gets its own folder.</li>
+    </ul>
+    <p><strong>Extra listing images.</strong> Add your size chart, care card, or a made-to-order slide in step 4. They’re added after the mockups in every design’s download and reshaped to match each image shape. The eye icon leaves one out.</p>
+    <h3>Two download buttons</h3>
+    <ul>
+      <li><strong>Download this design:</strong> one zip for the design that is showing. Use it for a single Etsy listing.</li>
+      <li><strong>Download all designs:</strong> one zip with a folder per design. Use it to produce a whole batch of listings at once.</li>
+    </ul>
+    <p>Files inside are numbered in your photo order, so image 01 is always your chosen main photo.</p>
+    <h3>Clearing your workspace</h3>
+    <p>When a batch is done, click <span class="ui">Clear designs</span> at the top of the Review area. It removes every design and keeps your product photos, print areas and layers, so you’re ready for the next batch: add designs, download, clear, repeat.</p>
+
+    <h2 id="saving">Saving your work</h2>
+    <p>Mockup Press saves automatically in your browser, so your photos, designs and settings are still there next time you open it on the same computer and browser.</p>
+    <p>That automatic save lives only in that one browser. Clearing your browsing data erases it, and a different computer or browser starts empty. For anything you want to keep, save a file:</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Button</th><th>What it saves</th><th>Use it for</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Save project</strong> (top of the tool)</td><td>Everything: photos, print areas, designs, layers, extra images, download settings</td><td>Backing up your work, moving to another computer, picking a listing back up later</td></tr>
+        <tr><td><strong>Save these photos as a pack</strong> (step 1)</td><td>Product photos and their print areas only</td><td>Reusing a set of blanks with any future design</td></tr>
+      </tbody>
+    </table></div>
+    <ul>
+      <li><strong>Opening a project:</strong> click <span class="ui">Open project</span>. It replaces what is currently in the tool, and asks first if you have unsaved work.</li>
+      <li><strong>Opening a pack:</strong> drop it into <span class="ui">Add photos or a pack</span> in step 1. It adds to the photos you already have.</li>
+    </ul>
+
+    <h2 id="tips">Tips and troubleshooting</h2>
+    <h3>Tips for mockups that sell</h3>
+    <ul>
+      <li><strong>Size the print to match reality.</strong> If the design prints 10 inches wide on a shirt about 20 inches across the chest, make the box about half the chest width. Buyers notice when a mockup oversells the print size.</li>
+      <li><strong>Put your strongest photo first.</strong> Image 01 becomes your Etsy thumbnail.</li>
+      <li><strong>Inspect before you download.</strong> One look with the magnifier catches most problems.</li>
+      <li><strong>Save a project per listing batch.</strong> Months later, you can reopen it and add a new color in minutes.</li>
+    </ul>
+    <div class="qa">
+      <h3>My design isn’t showing on some photos.</h3>
+      <p>A design only prints on the views ticked on its card. Click one of the missing photos: the note above the preview will offer to add the design to that view. If the photo itself has the wrong view, fix it in step 3 under <span class="ui">Advanced</span>.</p>
+      <h3>My props look wrong on a model photo.</h3>
+      <p>Click the <strong>layers icon</strong> on that photo’s Review card to leave layers off it. Other photos keep their props, and one download covers both.</p>
+      <h3>The print looks bent on a mug or candle.</h3>
+      <p>Open <span class="ui">Advanced</span> in step 3 and set <strong>Material</strong> to <strong>Hard surface</strong>. The print stops following fabric folds, and the print area re-centers on the product.</p>
+      <h3>The print landed in the wrong spot.</h3>
+      <p>Drag the box into place in step 3, or open <span class="ui">Advanced</span> and click <span class="ui">Find the product again</span>. Then use <span class="ui">Apply placement to all front photos</span> on the design card to match the other colors.</p>
+      <h3>The ink looks wrong on a shirt color.</h3>
+      <p>Check that photo’s <strong>Product color</strong> in step 3 under <span class="ui">Advanced</span>. Dark shirts use the light-ink file and light shirts use the dark-ink file. If a file sits in the wrong slot, click <span class="ui">Swap inks</span>.</p>
+      <h3>My design has a white box around it.</h3>
+      <p>The file has a solid background. Click <span class="ui">Remove background</span> on the design card, or re-export the art as a transparent PNG.</p>
+      <h3>My design moved or grew when I turned Trim on or off.</h3>
+      <p>That’s expected. Most PNGs have an invisible transparent margin around the artwork. With <strong>Trim empty space</strong> on, that margin is cut away, so the artwork itself fills more of the print area: it grows slightly and moves up a little. The dashed print area stays put; the thin outline inside it shows where the artwork now sits. The DPI badge drops a little too, because fewer pixels now cover the same print width. Anything 150 DPI or above is still print-ready.</p>
+      <h3>The light and dark versions are different sizes.</h3>
+      <p>Turn on <strong>Trim empty space</strong> in step 2.</p>
+      <h3>A file was skipped.</h3>
+      <p>The tool reads PNG, JPG and WebP. Re-save the file in one of those formats and add it again.</p>
+      <h3>Windows says the path is too long when unzipping.</h3>
+      <p>Right-click the zip, choose <strong>Extract All</strong>, and extract to a short location such as <code>C:\Mockups</code>.</p>
+      <h3>My work disappeared.</h3>
+      <p>Browser data may have been cleared, or you’re on a different browser or computer. Open your most recent <strong>project</strong> file to restore everything.</p>
+    </div>
+
+    <div class="end">
+      <p><strong>Ready to make your mockups?</strong> No blank photos yet? <a href="https://prairierootsgoods.com/product-category/mockup-packs/" style="background:none;color:var(--sage);padding:0;text-decoration:underline;font-weight:500">Get a Mockup Pack</a>.</p>
+      <a href="./">Open Mockup Press</a>
+    </div>
+  </main>
+</div>
+
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll(".toc a"));
+  var secs=links.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+  function mark(){
+    var y=window.scrollY+120, cur=0;
+    secs.forEach(function(s,i){ if(s&&s.offsetTop<=y) cur=i; });
+    links.forEach(function(a,i){ a.classList.toggle("on",i===cur); });
+  }
+  window.addEventListener("scroll",mark,{passive:true}); mark();
+})();
+</script>
+</body>
+</html>

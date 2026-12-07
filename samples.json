@@ -1,0 +1,62 @@
+{
+  "photos": [
+    {
+      "name": "Espresso tee on wood",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/07_Flat_Espresso_Wood_87634a.png",
+      "view": "front",
+      "tone": "dark",
+      "material": "fabric"
+    },
+    {
+      "name": "Model in a midnight tee",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/03_Model_Midnight_3a4e63.png",
+      "view": "front",
+      "tone": "dark",
+      "material": "fabric"
+    },
+    {
+      "name": "Navy tee sleeve, mountain overlook",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/02_Gildan_5000_Navy_1A2330_Mountain-Overlooks_Side-scaled.jpg",
+      "view": "side",
+      "tone": "dark",
+      "material": "fabric"
+    },
+    {
+      "name": "Mug by the fireplace",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/Prairie-Roots-Blank-Mug-Cabin-Fireplace-scaled.jpg",
+      "view": "front",
+      "tone": "light",
+      "material": "hard"
+    },
+    {
+      "name": "Candle in hands",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/Prairie-Roots-Blank-Label-Candle-Hands-scaled.jpg",
+      "view": "front",
+      "tone": "light",
+      "material": "hard"
+    }
+  ],
+  "designs": [],
+  "props": [
+    {
+      "name": "Sun hat",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/SunHat.png"
+    },
+    {
+      "name": "Leather book",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/LeatherBook.png"
+    },
+    {
+      "name": "Garden book",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/GardenBook.png"
+    },
+    {
+      "name": "Water bottle",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/WaterBottle.png"
+    },
+    {
+      "name": "Gardening shears",
+      "url": "https://prairierootsgoods.com/wp-content/uploads/2026/10/GardeningShears.png"
+    }
+  ]
+}
